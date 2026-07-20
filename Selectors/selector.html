@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        strong  p {
+            color: red;
+        }
+        div > p{
+            color:blue
+        }
+        section + p{
+            color:green
+        }
+        q ~ p{
+            color:orange
+        }
+    </style>
+</head>
+<body>
+    <!-- Combinator selectors -->
+     <h3>1.Descendant Combinator (space)</h3>
+    <strong>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Repellat, quos. Vitae adipisci incidunt consectetur maiores? Itaque dolores non doloremque quidem deserunt, provident ea iure harum, iste expedita eveniet facere quis.</p>
+    </strong>
+
+    <h3>2.Child Combinator (>)</h3>
+    <div>
+        <p>Paragraph 1 in the div.</p>
+        <p>Paragraph 2 in the div.</p>
+    <main>
+        <p>Paragraph 3 in the div (inside a section element).</p>
+    </main>
+        <p>Paragraph 4 in the div.</p>
+    </div>
+
+    <p>Paragraph 5. Not in a div.</p>
+    <p>Paragraph 6. Not in a div.</p>
+    
+    <h3>3.Next sibling combinator (+)</h3>
+    <section>
+        <p>lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+        <p>lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+    </section>
+    <p>lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+    <p>lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+    <section>
+        <p>lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+        <p>lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+    </section>
+    <p>lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+    <p>lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+    
+    <h3>4.Subsequent-sibling combinator (~)</h3>
+    <p>Paragraph 1.</p>
+    <q>
+        <p>Paragraph 2.</p>
+    </q>
+    <p>Paragraph 3.</p>
+    <i>Italic text.</i>
+    <p>Paragraph 4.</p>  
+</body>
+</html>
